@@ -1,4 +1,4 @@
-# Curvature-Constrained Vector Field for Motion Planning of Nonholonomic Robots
+# [Curvature-Constrained Vector Field for Motion Planning of Nonholonomic Robots, published on IEEE T-RO](https://ieeexplore.ieee.org/document/11300826/)
 
 This research focuses on navigating the 2D nonholonomic robot featuring an upper bound on the trajectory curvature to the target configuration via the curvature-constrained vector field (CVF) and the saturated control law with dynamic gain.
 
